@@ -1,0 +1,12 @@
+torch==2.10.0
+torchvision==0.25.0
+torchaudio==2.10.0
+diffusers==0.29.2
+transformers==4.43.3
+huggingface_hub==0.36.2
+accelerate==0.33.0
+flask
+python-dotenv
+safetensors==0.7.0
+sentencepiece
+protobuf
